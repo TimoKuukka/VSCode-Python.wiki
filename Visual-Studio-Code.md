@@ -90,46 +90,47 @@ Peruslaajennus ei enää sisällä Snippet-ominaisuuksia, jolloin seuraavaksi la
     💡 Käyttäjä voi luoda myös omia koodikatkelmia (snippet). Lisätietoja https://code.visualstudio.com/docs/editor/userdefinedsnippets Snippettejä koskevat asetukset löytyvät valikosta `File - Preferences - User Snippets`.
 
 ## Muita laajennuksia
-
 Työtä helpottamaan voi asentaa lukuisia laajennuksia. Seuraavassa taulukossa eräitä suosittuja laajennuksia.
-Nimi 	Käyttötarkoitus 	Huomautukset
-AREPL 	Konsoli, joka näyttää tulostukset ja muuttujien arvot realiajassa 	
-Kite 	Tarjoaa lisätietoja komennoista 	Opiskelijatunnuksella Pro-versio
-Python Preview 	Näyttää rakenteita graafisessa muodossa 	
-Python for VSCode 	Lisänä tai vaihtoehtona perus Python-laajennukselle 	Snippet-tuki, toimii myös yhdessä Python Snippets -laajennuksen kanssa. Yhdessä käytettynä sisennykset toimivat paremmin.
-Python Docstring Generator 	Apuväline koodin dokumentointiin 	
 
-Python Preview näyttää tietorakenteet graafisessa muodossa
+|Nimi |Käyttötarkoitus |Huomautukset |
+|---|---|---|
+|AREPL |Konsoli, joka näyttää tulostukset ja muuttujien arvot realiajassa|
+|Kite |Tarjoaa lisätietoja komennoista |Opiskelijatunnuksella Pro-versio|
+|Python Preview |Näyttää rakenteita graafisessa muodossa|	
+|Python for VSCode |Lisänä tai vaihtoehtona perus Python-laajennukselle |Snippet-tuki, toimii myös yhdessä Python Snippets -laajennuksen kanssa. Yhdessä käytettynä sisennykset toimivat paremmin.|
+|Python Docstring Generator |Apuväline koodin dokumentointiin|
 
-Python-koodia Python Preview laajennuksen näyttämänä
-Python virtuaaliympäristö
+![](https://github.com/TimoKuukka/VSCode-Python/blob/main/Docs/Pictures/PythonPreview.png)
 
-Kun olet avannut repositorion Visual Studio Codessa, ensimmäinen tehtävä on luoda projektia varten virtuaaliympäristö. Sen avulla estetään erilaisten kirjastojen latauksen mahdolliset haittavaikutukset koneeseen aikaisemmin asennettuihin Python-ohjelmiin. Ympäristö luodaan avaamalla VS Coden terminaali-ikkuna ja suorittamalla seuraava komento: python -m venv venv
-Virtuaaliympäristön aktivointi
+`Python-koodia Python Preview laajennuksen näyttämänä`
 
-Luontikomennon suorittamisen jälkeen projektihakemistoon syntyy venv-hakemisto. Kirjastot ladataan tämän kansion alikansioihin. Virtuaaliympäristö ei kuitenkaan ole käytettävissä, ennen kuin se on aktivoitu. Aktivointi tapahtuu venv\scripts-hakemistosta löytyvien aktivointiskriptien avulla. Powershell-pohjaista terminaalia käytettäessä se on Activate.ps1. Sen voi käynnistää hakemistopuusta hiiren 2-painikkeella ja valitsemalla Open in integrated terminal. Huomaa kirjoitusasu komennon suorituksessa: & tarkoittaa ulkoista ohjelmaa ja hakemistojen erottimena on / (kauttaviiva), eikä kenoviiva kuten Windows järjestelmässä yleensä.
+## Python virtuaaliympäristö
+Kun olet avannut repositorion Visual Studio Codessa, ensimmäinen tehtävä on luoda projektia varten virtuaaliympäristö. Sen avulla estetään erilaisten kirjastojen latauksen mahdolliset haittavaikutukset koneeseen aikaisemmin asennettuihin Python-ohjelmiin. Ympäristö luodaan avaamalla VS Coden terminaali-ikkuna ja suorittamalla seuraava komento: `python -m venv venv`
 
-Virtuaaliympäristön aktivointi
+## Virtuaaliympäristön aktivointi
+Luontikomennon suorittamisen jälkeen projektihakemistoon syntyy `venv`-hakemisto. Kirjastot ladataan tämän kansion alikansioihin. Virtuaaliympäristö ei kuitenkaan ole käytettävissä, ennen kuin se on aktivoitu. Aktivointi tapahtuu `venv\scripts`-hakemistosta löytyvien aktivointiskriptien avulla. Powershell-pohjaista terminaalia käytettäessä se on `Activate.ps1`. Sen voi käynnistää hakemistopuusta hiiren 2-painikkeella ja valitsemalla `Open in integrated terminal`. Huomaa kirjoitusasu komennon suorituksessa: `&` tarkoittaa ulkoista ohjelmaa ja hakemistojen erottimena on `/` (kauttaviiva), eikä kenoviiva kuten Windows järjestelmässä yleensä.
 
-Virtuaaliympäristön aktivointi
+![](https://github.com/TimoKuukka/VSCode-Python/blob/main/Docs/Pictures/VirtuaaliYmpAktivointi.png)
+
+**Virtuaaliympäristön aktivointi**
 
 Valitse hakemistopuusta (1) aktivointiskripti (2) ja käynnistä sen suoritus terminaalissa (3). Kun ympäristö on aktivoitunut se näkyy kehotteessa (4)
-Pylance-laajennus
 
+### Pylance-laajennus
 Pylance muokkaa värimaailmaa siten, että muuttujat, funktiot ja modulit näkyvät erilaisilla värisävyillä.
-Workspace:n poistaminen käytöstä
 
-Jos olet luonut vahingossa (hyväksynyt ehdotuksen) työtilan (Workspace), se saattaa sotkea .gitignore-märitykset ja repositorioon tulee ei-toivottuja tiedostoja. Työtilan voi poistaa käytöstä poistamalla workspaces kansion seuraavalla tavalla:
+## Workspace:n poistaminen käytöstä
+Jos olet luonut vahingossa (hyväksynyt ehdotuksen) työtilan (Workspace), se saattaa sotkea `.gitignore`-märitykset ja repositorioon tulee ei-toivottuja tiedostoja. Työtilan voi poistaa käytöstä poistamalla workspaces kansion seuraavalla tavalla:
 
 Klikkaa VSCodessa yläpalkista View ja sieltä Command Palette tai paina suoraan Ctrl+Shift+P. Kirjoita hakukenttään: >Workspaces: Remove ja hyväksy alle tuleva ehdotus: Workspaces: Remove Folder from Workspaces... Tämän jälkeen valitset poistettavaksi Workspaces kansion.
-Oletusasetusten palauttaminen
 
+## Oletusasetusten palauttaminen
 Jos olet tehnyt asetuksissa (settings.json) jossain vaiheessa sellaisia valintoja jotka vaikuttavat VSCoden käyttöön negatiivisesti, etkä löydä Googlella tai etsimällä File > Preferences > Settings -tiedostosta ongelman lähdettä, voit palautta oletusasetukset seuraavalla tavalla:
 
 Klikkaa File > Preferences > Settings > Extensions ja vieritä alaspäin kunnes minkä tahansa asetuksen alla näet linkin: "Edit in settings.json" Klikkaa sitä, poista kaikki teksti aaltosulkeiden välistä ja tallenna tiedosto.
 
 Pääset käsiksi settings.json tiedostoon myös työasematason kansioista:
 
-    Windows: %APPDATA%\Code\User\settings.json
-    macOS: $HOME/Library/Application Support/Code/User/settings.json
-    Linux: $HOME/.config/Code/User/settings.json
+    * Windows: %APPDATA%\Code\User\settings.json
+    * macOS: $HOME/Library/Application Support/Code/User/settings.json
+    * Linux: $HOME/.config/Code/User/settings.json
