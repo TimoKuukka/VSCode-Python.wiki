@@ -73,23 +73,23 @@ Asennuksen jälkeen saatetaan kysyä kieliopintarkastajan (linter) asennusta (1)
 
 ### Python snippets
 
-Peruslaajennus ei enää sisällä Snippet-ominaisuuksia, jolloin seuraavaksi laajennukseksi kannattaa lisätä esim. python snippets
+Peruslaajennus ei enää sisällä Snippet-ominaisuuksia, jolloin seuraavaksi laajennukseksi kannattaa lisätä esim. `python snippets`
 
-Yksi monista snippet-työkaluista pythonia varten
+![](https://github.com/TimoKuukka/VSCode-Python/blob/main/Docs/Pictures/4PythonSnippet.png)
 
-Snippet-laajennuksen lisääminen
+`Snippet-laajennuksen lisääminen`
 
-Snippetin lisääminen koodiin
+![](https://github.com/TimoKuukka/VSCode-Python/blob/main/Docs/Pictures/SnippettityokaluKaytossa.png)
 
-Koodikatkelman lisäämien
+`Koodikatkelman lisäämien`
 
-    ⚠️ Laajennuksia muokataan jatkuvasti. Uusia ominaisuuksia lisätään ja vanhoja poistetaan. Osasta laajennuksen ominaisuuksia saatetaan tehdä oma laajennus ja taisinaan rakennetaan jopa useista laajennuksista koostuvia paketteja. Kirjalliset ohjeet, videoista puhumattakaan, ovat muutaman kuukauden kuluttua vanhentuneita. Oman työaseman Visualstudio Code:n päivitysten kuvaukset kannattaakin lukea ennen niiden asentamista. Joskus siella voidaan myös kertoa jo poistetun toiminnon palauttamisesta.
+    ⚠️ Laajennuksia muokataan jatkuvasti. Uusia ominaisuuksia lisätään ja vanhoja poistetaan. Osasta laajennuksen ominaisuuksia saatetaan tehdä oma laajennus ja toisinaan rakennetaan jopa useista laajennuksista koostuvia paketteja. Kirjalliset ohjeet, videoista puhumattakaan, ovat muutaman kuukauden kuluttua vanhentuneita. Oman työaseman Visual Studio Code:n päivitysten kuvaukset kannattaakin lukea ennen niiden asentamista. Joskus siella voidaan myös kertoa jo poistetun toiminnon palauttamisesta.
 
     ⚠️ Laajennuksiin saattaa sisältyä myös ei-toivottuja ominaisuuksia. Esim. python snippets sisentää rumasti, joten sen tuottamaa koodia pitää muokata esim. hiiren 2-painikkeen valikosta löytyvällä Format Document-toiminnolla.
 
-    💡 Käyttäjä voi luoda myös omia koodikatkelmia (snippet). Lisätietoja https://code.visualstudio.com/docs/editor/userdefinedsnippets Snippettejä koskevat asetukset löytyvät valikosta File - Preferences - User Snippets.
+    💡 Käyttäjä voi luoda myös omia koodikatkelmia (snippet). Lisätietoja https://code.visualstudio.com/docs/editor/userdefinedsnippets Snippettejä koskevat asetukset löytyvät valikosta `File - Preferences - User Snippets`.
 
-Muita laajennuksia
+## Muita laajennuksia
 
 Työtä helpottamaan voi asentaa lukuisia laajennuksia. Seuraavassa taulukossa eräitä suosittuja laajennuksia.
 Nimi 	Käyttötarkoitus 	Huomautukset
